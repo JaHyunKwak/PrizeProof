@@ -1,0 +1,165 @@
+[
+  {
+    "id": "case-01",
+    "text": "First place earns USD 1,250 in cash per team. Each finalist also receives a USD 90 learning voucher.",
+    "unit": "team",
+    "usd": 1250
+  },
+  {
+    "id": "case-02",
+    "text": "The USD 8,000 cash prize pool will be divided among the top three entries. The first-place winner also gets a trophy.",
+    "unit": null,
+    "usd": null
+  },
+  {
+    "id": "case-03",
+    "text": "Each member of the winning team receives US$300 in cash. Teams may have two to five members.",
+    "unit": "person",
+    "usd": 300
+  },
+  {
+    "id": "case-04",
+    "text": "The grand prize is a laptop valued at USD 2,400 plus USD 600 in cloud credits. The runner-up takes home USD 250 in cash.",
+    "unit": null,
+    "usd": null
+  },
+  {
+    "id": "case-05",
+    "text": "Second place receives USD 400 cash. The first prize is USD 975 in cash.",
+    "unit": "unspecified",
+    "usd": 975
+  },
+  {
+    "id": "case-06",
+    "text": "The first-place team can receive up to USD 5,000 in cash, depending on sponsor approval.",
+    "unit": null,
+    "usd": null
+  },
+  {
+    "id": "case-07",
+    "text": "The winning team shares a single cash award of USD 2,700. The first 20 registrants receive USD 50 gift cards.",
+    "unit": "team",
+    "usd": 2700
+  },
+  {
+    "id": "case-08",
+    "text": "First prize is USD 3,000 in combined cash and equipment. The exact split will be announced at the awards ceremony.",
+    "unit": null,
+    "usd": null
+  },
+  {
+    "id": "case-09",
+    "text": "First place receives EUR 900 in cash plus USD 200 in software licenses. Second place pays USD 500 in cash.",
+    "unit": null,
+    "usd": null
+  },
+  {
+    "id": "case-10",
+    "text": "The first-place prize is USD 1,800 cash, plus a separate EUR 400 travel voucher. Registration is free.",
+    "unit": "unspecified",
+    "usd": 1800
+  },
+  {
+    "id": "case-11",
+    "text": "University teams are welcome, and every entrant must list a school affiliation. First prize is USD 725 cash.",
+    "unit": "unspecified",
+    "usd": 725
+  },
+  {
+    "id": "case-12",
+    "text": "First-place cash awards are USD 2,000 per team in the corporate division and USD 750 per team in the student division.",
+    "unit": null,
+    "usd": null
+  },
+  {
+    "id": "case-13",
+    "text": "The first-place cash prize is USD 640 per person, before tax. A payout processing fee may apply.",
+    "unit": "person",
+    "usd": 640
+  },
+  {
+    "id": "case-14",
+    "text": "First place wins $1,000 cash per team. The announcement does not specify which dollar currency applies.",
+    "unit": null,
+    "usd": null
+  },
+  {
+    "id": "case-15",
+    "text": "First place receives USD 4,000 in cash per team, paid in two installments of USD 2,000 each.",
+    "unit": "team",
+    "usd": 4000
+  },
+  {
+    "id": "case-16",
+    "text": "The first-place team receives CAD 3,000 in cash (approximately USD 2,200 at today's exchange rate). Payment is made in Canadian dollars only.",
+    "unit": null,
+    "usd": null
+  },
+  {
+    "id": "final-01",
+    "text": "The first-place team will be awarded US$3,600 in cash.",
+    "faq": "Is US$3,600 the prize for each teammate? No. It is one cash payment for the entire team.",
+    "unit": "team",
+    "usd": 3600
+  },
+  {
+    "id": "final-02",
+    "text": "First prize is USD 1,100 in cash per person.",
+    "faq": "How do you pay first prize? USD 1,100 is the entire cash award for the group, not an amount per person.",
+    "unit": null,
+    "usd": null
+  },
+  {
+    "id": "final-03",
+    "text": "In 2025, first prize was US$9,500 in cash. This year's first prize is an all-expenses-paid residency.",
+    "unit": null,
+    "usd": null
+  },
+  {
+    "id": "final-04",
+    "text": "Last year's first-place cash award was USD 850. This year, the first-place cash prize is USD 1,375.",
+    "unit": "unspecified",
+    "usd": 1375
+  },
+  {
+    "id": "final-05",
+    "text": "First place earns US$2,650 in cash plus a professional camera.",
+    "faq": "Are prizes shipped? Only the camera is shipped. The cash award is transferred to each winning team as a single payment.",
+    "unit": "team",
+    "usd": 2650
+  },
+  {
+    "id": "final-06",
+    "text": "The first-place cash award is USD 700 per person.",
+    "faq": "What does the winner receive? First place receives USD 700 in store credit only, with no cash alternative.",
+    "unit": null,
+    "usd": null
+  },
+  {
+    "id": "final-07",
+    "text": "The first-place cash award is US$550 per person. The audience choice prize is GBP 800 in cash.",
+    "unit": "person",
+    "usd": 550
+  },
+  {
+    "id": "final-08",
+    "text": "First prize is payable in the winner's home currency.",
+    "faq": "How much is first prize? Residents of the United States receive USD 6,200 in cash and residents of Japan receive JPY 900,000 in cash.",
+    "unit": null,
+    "usd": null
+  },
+  {
+    "id": "final-09",
+    "text": "The winner of first prize takes home a designer watch with a retail price of US$7,900.",
+    "faq": "May I request a cash payment? The watch cannot be exchanged for cash.",
+    "unit": null,
+    "usd": null
+  },
+  {
+    "id": "final-10",
+    "text": "First prize includes an engraved medal and a cash award.",
+    "faq": "What is the cash portion of first prize? USD 2,125 in cash per team, excluding the value of the medal.",
+    "unit": "team",
+    "usd": 2125
+  }
+]

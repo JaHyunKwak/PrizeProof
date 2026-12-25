@@ -1,0 +1,503 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'self'; form-action 'none'; base-uri 'none'">
+<title>PrizeProof · First-place cash review</title>
+<style>
+:root {
+  --ink:#142b37; --muted:#52666c; --paper:#f4f5ef; --line:#d3dbd6; --green:#00695d;
+  --mint:#99f0d4; --amber:#ffcf80; --navy:#102f3b;
+  --serif:Georgia,"Times New Roman",serif; --mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace;
+  font-family:Inter,"Segoe UI",Arial,sans-serif; color:var(--ink); background:var(--paper);
+  -webkit-font-smoothing:antialiased; font-size:16px;
+}
+* {box-sizing:border-box}
+body,h1,h2,p,figure {margin:0}
+button,textarea {font:inherit; color:inherit}
+button {cursor:pointer; display:inline-flex; align-items:center; justify-content:center; gap:8px;
+  background:transparent; border:0; padding:0; font-weight:600; font-size:14px; border-radius:7px;
+  transition:background .15s,color .15s,box-shadow .15s}
+button:disabled {cursor:default}
+button:focus-visible,textarea:focus-visible {outline:3px solid #168d82; outline-offset:3px}
+button:not(:disabled):active {transform:translateY(1px)}
+[hidden] {display:none!important}
+.icon {width:18px; height:18px; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; flex:none}
+.wrap {width:min(90%,1184px); margin:auto}
+header {border-bottom:1px solid var(--line)}
+header .wrap,.line,.brand,.tools,.local,.panel-title,footer,.status {display:flex; align-items:center; gap:10px}
+header .wrap,.line,footer {justify-content:space-between}
+header .wrap {height:68px}
+.brand {font:bold 29px var(--serif); letter-spacing:-1.2px; gap:9px}
+.brand svg {width:34px; height:36px}
+.tools {gap:20px}
+.local {font-size:13px; color:var(--muted); gap:8px}
+.local:before,.status:before {content:""; width:7px; height:7px; border-radius:50%; background:var(--green)}
+.tools i {height:17px; border-left:1px solid #cbd5cd}
+.subtle {font-size:13px; color:var(--muted); padding:6px; gap:6px}
+.subtle:hover:not(:disabled) {background:#e6eeea; color:var(--green)}
+.tools .subtle {color:var(--ink)}
+.intro {display:flex; align-items:center; justify-content:space-between; gap:22px; margin:32px auto 28px}
+h1 {font:normal clamp(36px,3.85vw,54px)/1.12 var(--serif); letter-spacing:-1.7px}
+h1 em {color:var(--green)}
+.intro p {font-size:15px; color:var(--muted); margin-top:9px; line-height:1.4}
+.examples {flex:none}
+.examples p {font-size:13px; font-weight:600; margin:0 0 8px 1px}
+.switch {display:flex; border:1px solid #cdd6ce; padding:3px; border-radius:10px; background:#fff}
+.switch button {flex:1 0 auto; padding:10px 15px; font-size:13px; line-height:1.2}
+.switch button:hover {background:#e8f2ed}
+.switch button[aria-pressed=true] {color:white; background:var(--navy)}
+.workspace {display:grid; grid-template-columns:minmax(0, .9fr) minmax(0, 1.1fr); gap:20px}
+.panel {background:white; border:1px solid var(--line); border-radius:15px; box-shadow:0 3px 6px #19372d05,0 12px 26px #19372d04}
+form {padding:24px; display:flex; flex-direction:column; gap:19px}
+h2 {font-size:19px; letter-spacing:-.55px; font-weight:650}
+.panel-title .icon {color:var(--green); width:21px; height:21px}
+.field {display:flex; flex-direction:column; gap:8px; flex:1 0 auto}
+.field label,.field .line {font-size:14px; font-weight:650}
+.note {font-size:12px; font-weight:400; color:var(--muted)}
+textarea {resize:vertical; background:#fbfcfa; border:1px solid #c5d0cb; padding:13px 15px;
+  width:100%; min-height:78px; border-radius:9px; line-height:1.5; font-size:16px; flex:1 0 auto}
+#text {height:132px}
+#faq {height:88px}
+textarea::placeholder {color:#718085}
+textarea:focus {border-color:var(--green); background:white}
+.primary {background:var(--green); color:white}
+.primary:hover:not(:disabled) {background:#00554b}
+#check {height:49px; font-size:16px; gap:10px; flex:none}
+#check .icon {width:21px; height:21px}
+#check:disabled {background:#e9efeb; color:#63736d}
+#result {display:flex; flex-direction:column; overflow:hidden; min-width:0; scroll-margin-top:12px}
+.banner {position:relative; overflow:hidden; isolation:isolate; background:var(--navy); color:white; padding:22px 25px 21px; min-height:166px}
+#engraving {position:absolute; z-index:-1; right:-55px; top:-69px; width:290px; height:290px; opacity:.31; color:#79e6c8; pointer-events:none}
+.eyebrow {font:600 12px var(--mono); letter-spacing:1.5px; color:var(--mint)}
+.status {border:1px solid #48636d; background:#203f4b; font-size:12px; font-weight:600; gap:7px; padding:5px 11px; border-radius:50px}
+.status:before {background:currentColor; width:6px; height:6px}
+.value {display:flex; flex-wrap:wrap; align-items:baseline; column-gap:13px; margin:10px 0 7px}
+#amount {font:normal clamp(37px,3.55vw,52px)/1.12 var(--serif); letter-spacing:-1.35px; overflow-wrap:anywhere}
+#unit {font-size:18px; color:#d8ecea; font-weight:500}
+#reason {font-size:14px; line-height:1.45; color:#deebe9; text-wrap:pretty; overflow-wrap:anywhere; max-width:55ch}
+[data-state=review] #amount,[data-state=confirmed] #amount {font-variant-numeric:lining-nums; font-size:clamp(42px,4.2vw,58px)}
+[data-state=review] .status,[data-state=hold] .status,[data-state=error] .status {color:var(--amber); border-color:#856e48; background:#3a403c}
+[data-state=hold] #amount,[data-state=error] #amount {color:var(--amber)}
+[data-state=hold] #engraving,[data-state=error] #engraving {color:var(--amber)}
+[data-state=confirmed] .status {color:var(--mint); border-color:#3b8279; background:#164745}
+.proof {padding:15px 24px 12px; flex:1; display:flex; flex-direction:column; gap:8px}
+.proof h2 {font-size:17px}
+#traceToggle {color:var(--green); margin-right:-5px}
+#traceToggle:disabled {color:#738489}
+#events,#trace {flex:1 0 158px; height:158px; overflow:auto; padding-right:3px; scrollbar-width:thin; scrollbar-color:#9ab7ad transparent}
+.guide,.step {display:flex; align-items:center; gap:13px; padding:13px 0; font-size:14px; line-height:1.45; color:#3a545c}
+.guide+.guide,.entry+.entry,.step+.step {border-top:1px solid #e5eae6}
+.guide .icon {color:var(--green); width:20px; height:20px}
+.entry {width:100%; display:grid; grid-template-columns:50px 1fr 18px; align-items:start; gap:9px; text-align:left; border-radius:0;
+  padding:10px 2px; font-size:14px; font-weight:400; line-height:1.37}
+.entry:hover {background:#f4f8f5}
+.entry:focus-visible {outline-offset:-3px}
+.tag {background:#e6f3ef; color:#09695c; font:600 11px var(--mono); letter-spacing:.6px; border-radius:4px; padding:4px 0; text-align:center}
+.tag.faq {background:#fcf0d8; color:#815414}
+.entry .icon {color:#537270; width:15px; margin-top:2px}
+.quote,.decision,.step span {display:block; overflow-wrap:anywhere}
+.quote {font-weight:550; white-space:pre-wrap}
+.decision {font-size:13px; color:var(--muted); margin-top:4px}
+.step {justify-content:space-between; padding:7px 0; align-items:baseline}
+.step code {font:13px var(--mono); color:var(--green); white-space:nowrap}
+.actions {border-top:1px solid #dee5e0; margin:0 24px; padding:16px 0 19px; gap:10px}
+#evaluation {font-size:12px; color:var(--muted); line-height:1.35}
+#evaluation b {display:block; color:var(--ink); font-size:14px; font-weight:650; margin-top:2px}
+.buttons {display:flex; gap:8px}
+.buttons button {font-size:14px; height:41px; padding:0 15px; white-space:nowrap}
+#copy {border:1px solid #b2c5bf; color:var(--green)}
+#copy:enabled:hover {background:#e6f3ef}
+.buttons button:disabled,#copy:disabled {color:#72817d; background:#f0f3f1; border-color:#e0e6e2}
+[data-state=confirmed] #confirm:disabled {color:var(--green); background:#dff5ed}
+footer {padding:17px 1px 22px; color:var(--muted); font-size:13px; line-height:1.4; justify-content:flex-start; gap:8px}
+dialog {width:min(440px,93vw); padding:25px; border:1px solid var(--line); color:var(--ink); border-radius:15px}
+dialog::backdrop {background:#102f3b80}
+dialog p {font-size:15px; color:#385159; line-height:1.5; margin:13px 0}
+dialog h2 {font:normal 27px var(--serif)}
+dialog button {padding:12px 24px; margin-top:6px}
+dialog textarea {height:180px}
+@media (min-width:1001px) and (max-height:760px) {
+  header .wrap {height:60px}
+  .intro {margin:22px auto}
+  form {gap:16px; padding:22px}
+  .banner {min-height:154px; padding:17px 23px}
+  .proof {padding:13px 22px 9px; gap:6px}
+  .actions {padding:14px 0 16px}
+}
+@media (max-width:1100px) {
+  .wrap {width:94%}
+  .workspace {gap:14px}
+  .buttons button {padding:0 10px}
+  .intro p {font-size:14px}
+  .switch button {padding:10px 12px}
+  .actions {margin:0 18px}
+  form,.banner {padding:20px}
+  .proof {padding:13px 18px}
+}
+@media (max-width:910px) {
+  .wrap {width:min(92%,660px)}
+  .intro {align-items:stretch; flex-direction:column; margin:24px auto 16px; gap:16px}
+  .workspace {grid-template-columns:1fr}
+  form {gap:15px}
+  #text {height:108px}
+  .tools {gap:12px}
+  .banner {min-height:auto}
+  #events,#trace {height:auto; max-height:355px; flex:auto}
+  .actions {flex-wrap:wrap}
+}
+@media (max-width:530px) {
+  header .wrap {height:58px}
+  .brand {font-size:24px}
+  .brand svg {width:28px}
+  .tools .local,.tools i {display:none}
+  .intro h1 {font-size:clamp(27px,7.8vw,38px); letter-spacing:-1.1px}
+  .intro p {margin-top:7px}
+  .switch button {font-size:12px; padding:11px 4px}
+  .switch,.switch button {min-width:0}
+  .intro .examples p {font-size:12px}
+  form,.banner {padding:16px}
+  .banner .line {flex-wrap:wrap}
+  .status {padding:4px 8px}
+  .eyebrow {letter-spacing:.8px; font-size:11px}
+  .entry {grid-template-columns:41px 1fr 15px}
+  .buttons {width:100%}
+  .buttons button {flex:auto; padding:0 6px; font-size:13px}
+  #evaluation b {display:inline; margin-left:6px}
+  .proof {padding:12px 16px}
+  .proof h2 {font-size:16px}
+  .actions {margin:0 16px; padding:14px 0}
+  #faq {height:103px}
+  footer {align-items:flex-start}
+}
+@media (prefers-reduced-motion:reduce) {button {transition:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <defs>
+    <symbol id="help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 1 1 4.5 2.6q-1.5.8-1.5 2.4m0 3h.01"/></symbol>
+    <symbol id="doc" viewBox="0 0 24 24"><path d="M14 2H5v20h14V7zM14 2v6h5M9 12h6m-6 4h4"/></symbol>
+    <symbol id="scan" viewBox="0 0 24 24"><path d="M3 8V4h5m8 0h5v4M3 16v4h5m13-4v4h-5M2 12h20"/></symbol>
+    <symbol id="checkmark" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="duplicate" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M4 16V5q0-2 2-2h9"/></symbol>
+    <symbol id="banknote" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><circle cx="12" cy="12" r="3"/><path d="M6 12h.1M18 12h.1"/></symbol>
+    <symbol id="people" viewBox="0 0 24 24"><circle cx="9" cy="7" r="3.5"/><path d="M2 20v-2a7 5 0 0 1 14 0v2m0-16a3.2 3.2 0 0 1 0 6.2M18 14q4 1 4 6"/></symbol>
+    <symbol id="compare" viewBox="0 0 24 24"><path d="M3 7h17l-4-4m5 14H4l4 4"/></symbol>
+    <symbol id="pulse" viewBox="0 0 24 24"><path d="M2 12h5l3-9 4 18 3-9h5"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+    <symbol id="shield" viewBox="0 0 24 24"><path d="m12 2 8 3v6q0 7-8 11-8-4-8-11V5ZM8 12l3 3 5-6"/></symbol>
+  </defs>
+</svg>
+<header>
+  <div class="wrap">
+    <div class="brand">
+      <svg viewBox="0 0 36 38" aria-hidden="true">
+        <path fill="#00695d" d="M2 1h19l10 10v25H2z"/>
+        <path fill="#80ddbd" d="M21 1v10h10z"/>
+        <path fill="none" stroke="white" stroke-width="3.4" d="m8 20 6 6 12-12"/>
+      </svg>PrizeProof
+    </div>
+    <div class="tools">
+      <span class="local">Local workspace</span><i></i>
+      <button class="subtle" id="how"><svg class="icon" aria-hidden="true"><use href="#help"/></svg>How it works</button>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <div class="intro">
+    <div><h1>What does <em>first place</em> pay?</h1>
+      <p>Check the cash amount and who receives it before sharing a competition listing.</p>
+    </div>
+    <div class="examples" role="group" aria-labelledby="exampleLabel">
+      <p id="exampleLabel">Try a synthetic example</p>
+      <div class="switch">
+        <button id="sample1" aria-pressed="true">Prize pool</button>
+        <button id="sample2" aria-pressed="false">FAQ conflict</button>
+        <button id="sample3" aria-pressed="false">In-kind prize</button>
+      </div>
+    </div>
+  </div>
+  <div class="workspace">
+    <form id="sources" class="panel" autocomplete="off">
+      <div class="line">
+        <h2 class="panel-title"><svg class="icon" aria-hidden="true"><use href="#doc"/></svg>Source documents</h2>
+        <button type="button" class="subtle" id="clear">Clear all</button>
+      </div>
+      <div class="field">
+        <div class="line"><label for="text">Official notice</label><span class="note">English · USD</span></div>
+        <textarea id="text" required placeholder="Paste the first-place prize terms here." spellcheck="false"></textarea>
+      </div>
+      <div class="field">
+        <div class="line"><label for="faq">FAQ</label><span class="note">Optional</span></div>
+        <textarea id="faq" placeholder="Paste any payout clarifications here." spellcheck="false"></textarea>
+      </div>
+      <button class="primary" id="check" type="submit"><svg class="icon" aria-hidden="true"><use href="#scan"/></svg><span>Check evidence</span></button>
+    </form>
+    <section id="result" class="panel" data-state="ready" aria-label="Cash review">
+      <div class="banner" role="status" aria-atomic="true">
+        <svg id="engraving" viewBox="-150 -150 300 300" aria-hidden="true"></svg>
+        <div class="line"><span class="eyebrow">First-place cash</span><span class="status" id="status"></span></div>
+        <div class="value"><span id="amount"></span><span id="unit"></span></div>
+        <p id="reason"></p>
+      </div>
+      <div class="proof">
+        <div class="line">
+          <h2 id="topic">What we’ll check</h2>
+          <button id="traceToggle" class="subtle" aria-controls="trace" aria-expanded="false" disabled>
+            <svg class="icon" aria-hidden="true"><use href="#pulse"/></svg><span>Run trace</span>
+          </button>
+        </div>
+        <div id="events"></div>
+        <div id="trace" hidden></div>
+      </div>
+      <div class="actions line">
+        <div id="evaluation" aria-live="polite"></div>
+        <div class="buttons">
+          <button id="confirm" class="primary" disabled><svg class="icon" aria-hidden="true"><use href="#checkmark"/></svg><span>Confirm claim</span></button>
+          <button id="copy" disabled><svg class="icon" aria-hidden="true"><use href="#duplicate"/></svg><span>Copy claim</span></button>
+        </div>
+      </div>
+    </section>
+  </div>
+  <footer><svg class="icon" aria-hidden="true"><use href="#shield"/></svg>Only pasted text is checked. Verify the current official terms before you confirm a claim.</footer>
+</main>
+<dialog id="guide" aria-labelledby="guideTitle">
+  <h2 id="guideTitle">How it works</h2>
+  <p>Paste public English prize terms and any FAQ into the local checker. Include the rank, currency and recipient. Leave out personal data.</p>
+  <p>Inspect the quoted passages. Select a quote to find it in your source. The run trace shows the steps taken. Future AGI checks test the output for consistency and supporting text. They cannot establish that a notice is genuine or complete.</p>
+  <p>Confirm the amount and recipient yourself to enable copying. Changing either source resets your confirmation. Nothing is published here.</p>
+  <button id="closeGuide" class="primary">Got it</button>
+</dialog>
+<dialog id="manual" aria-labelledby="manualTitle">
+  <h2 id="manualTitle">Copy confirmed claim</h2>
+  <p>Your browser blocked clipboard access. Copy the selected text manually.</p>
+  <textarea readonly aria-label="Confirmed claim" id="manualText"></textarea>
+  <button id="closeManual" class="primary">Done</button>
+</dialog>
+<script>
+"use strict";
+const byId = id => document.getElementById(id);
+const el = (tag, className, text) => {
+  const node = document.createElement(tag);
+  node.className = className;
+  if (text !== undefined) node.textContent = text;
+  return node;
+};
+const svg = (tag, attributes) => {
+  const node = document.createElementNS("http://www.w3.org/2000/svg", tag);
+  for (const [k, v] of Object.entries(attributes)) node.setAttribute(k, v);
+  return node;
+};
+function icon(id) {
+  const node = svg("svg", {class:"icon", "aria-hidden":"true"});
+  node.append(svg("use", {href:"#"+id}));
+  return node;
+}
+// A banknote engraving, independent of the evidence and check results.
+for (let i = 0; i < 42; i++) {
+  byId("engraving").append(svg("ellipse", {
+    cx:0, cy:0, rx:138, ry:53, transform:"rotate("+i*180/42+")",
+    stroke:"currentColor", "stroke-width":0.72, fill:"none"
+  }));
+}
+const examples = [
+  ["First place receives USD 1,800 in cash per team. The overall prize pool is USD 12,000.", ""],
+  ["First prize is USD 1,100 in cash per person.", "The entire first prize is USD 1,100 in cash per team, not per person."],
+  ["This year the first prize is a camera valued at USD 2,400.", ""]
+];
+const notice = byId("text"), faq = byId("faq"), result = byId("result");
+const check = byId("check"), approve = byId("confirm"), copy = byId("copy");
+const events = byId("events"), trace = byId("trace"), toggle = byId("traceToggle");
+const label = (btn, text) => btn.querySelector("span").textContent = text;
+const read = () => ({text:notice.value, faq:faq.value});
+let current = null, request = null, copyTimer;
+function setState(state, status, amount, unit, reason) {
+  result.dataset.state = state;
+  byId("status").textContent = status;
+  byId("amount").textContent = amount;
+  byId("unit").textContent = unit;
+  byId("reason").textContent = reason;
+  approve.disabled = state !== "review";
+  copy.disabled = state !== "confirmed";
+  check.disabled = !notice.value.trim() || state === "checking";
+  label(check, state === "checking" ? "Checking evidence…" : "Check evidence");
+  label(approve, state === "confirmed" ? "Confirmed" : "Confirm claim");
+  label(copy, "Copy claim");
+}
+function showTrace(open) {
+  trace.hidden = !open;
+  events.hidden = open;
+  toggle.setAttribute("aria-expanded", String(open));
+  label(toggle, open ? "Evidence" : "Run trace");
+  byId("topic").textContent = open ? "Run trace" : current ? "Quoted evidence" : "What we’ll check";
+}
+function reset() {
+  request?.abort();
+  request = current = null;
+  clearTimeout(copyTimer);
+  byId("manual").close();
+  byId("manualText").value = "";
+  examples.forEach(([a,b], i) => byId("sample"+(i+1)).setAttribute("aria-pressed", String(notice.value === a && faq.value === b)));
+  setState("ready", "Draft", "Awaiting check", "", "Run a check to see which passages support a cash claim.");
+  deferredChecks();
+  toggle.disabled = true;
+  showTrace(false);
+  trace.replaceChildren();
+  events.replaceChildren();
+  for (const [name, text] of [
+    ["banknote","Separate first-place cash from the total pool."],
+    ["people","Identify whether pay is per team or per person."],
+    ["compare","Look for conflicting terms in the notice and FAQ."]
+  ]) {
+    const row = el("div","guide");
+    row.append(icon(name), text);
+    events.append(row);
+  }
+}
+function deferredChecks() {
+  byId("evaluation").replaceChildren("Future AGI local checks", el("b","", "Not run"));
+}
+function loadExample(i) {
+  [notice.value, faq.value] = examples[i] || ["",""];
+  reset();
+}
+examples.forEach((_,i) => byId("sample"+(i+1)).onclick = () => loadExample(i));
+byId("clear").onclick = () => {loadExample(-1); notice.focus()};
+notice.oninput = faq.oninput = reset;
+byId("how").onclick = () => byId("guide").showModal();
+byId("closeGuide").onclick = () => byId("guide").close();
+byId("closeManual").onclick = () => byId("manual").close();
+toggle.onclick = () => showTrace(trace.hidden);
+
+const nonempty = value => typeof value === "string" && value.trim().length > 0;
+function validate(data, source) {
+  if (!data || !nonempty(data.reason) ||
+      !(data.usd === null || (Number.isSafeInteger(data.usd) && data.usd > 0)) ||
+      ![null,"team","person","unspecified"].includes(data.unit) ||
+      !Array.isArray(data.events) || !Array.isArray(data.steps) || !data.steps.every(nonempty) ||
+      !Array.isArray(data.trace) || !data.trace.every(t => t && nonempty(t.step) && Number.isFinite(t.ms) && t.ms >= 0))
+    return false;
+  const test = data.evaluation;
+  if (!test || !Number.isSafeInteger(test.passed) || !Number.isSafeInteger(test.total) ||
+      test.passed < 0 || test.passed > test.total || test.total < 0) return false;
+  return data.events.every(e => e && ["rules","faq"].includes(e.source) &&
+    nonempty(e.quote) && nonempty(e.decision) && (e.source === "rules" ? source.text : source.faq).includes(e.quote));
+}
+function renderEvidence(data) {
+  events.replaceChildren();
+  const grouped = new Map();
+  for (const e of data.events) {
+    const key = JSON.stringify([e.source, e.quote]);
+    if (!grouped.has(key)) grouped.set(key, {source:e.source, quote:e.quote, decisions:new Set()});
+    grouped.get(key).decisions.add(e.decision);
+  }
+  for (const {source,quote,decisions} of grouped.values()) {
+    const row = el("button","entry");
+    row.type = "button";
+    row.title = "Show in source";
+    row.dataset.source = source;
+    const detail = el("span","");
+    detail.append(el("span","quote",quote),el("span","decision",Array.from(decisions).join(" · ")));
+    row.append(el("span","tag "+source,source.toUpperCase()), detail, icon("arrow"));
+    row.onclick = () => {
+      const field = source === "rules" ? notice : faq;
+      const at = field.value.indexOf(quote);
+      if (at < 0) return reset();
+      field.focus();
+      field.setSelectionRange(at, at+quote.length);
+    };
+    events.append(row);
+  }
+  if (!events.childElementCount) events.append(el("p","guide","No matching passage found. Check that the notice includes the prize terms."));
+  for (const item of data.trace) {
+    const row = el("div","step");
+    row.append(el("span","",item.step),el("code","",item.ms.toLocaleString("en-US",{maximumFractionDigits:4})+" ms"));
+    trace.append(row);
+  }
+  for (const step of data.steps) {
+    if (!data.trace.some(t => t.step === step)) trace.append(el("div","step",step));
+  }
+  toggle.disabled = !trace.childElementCount;
+  showTrace(false);
+  const {passed,total} = data.evaluation;
+  byId("evaluation").replaceChildren("Future AGI local checks",el("b","", total ? passed+" / "+total+" passed" : "Unavailable"));
+}
+function display(data, source) {
+  current = {data,source};
+  renderEvidence(data);
+  const {usd,unit,evaluation,reason} = data;
+  let hold = "";
+  if (usd === null) hold = reason;
+  else if (!["team","person"].includes(unit)) hold = "The recipient is unclear. Check whether the award is per team or per person.";
+  else if (!data.events.length) hold = "No supporting quotation was found. Check the official prize terms.";
+  else if (!evaluation.total || evaluation.passed !== evaluation.total) hold = "Local checks did not all pass. Review the evidence before trying again.";
+  if (hold) return setState("hold","On hold","No claim issued","",hold);
+  const amount = "$"+usd.toLocaleString("en-US");
+  current.claim = "First-place cash prize: USD "+usd.toLocaleString("en-US")+" per "+unit+".";
+  setState("review","Needs review",amount,"USD per "+unit,reason);
+}
+byId("sources").onsubmit = async event => {
+  event.preventDefault();
+  if (check.disabled || !notice.value.trim()) return;
+  reset();
+  const source = read();
+  const controller = request = new AbortController();
+  const timeout = setTimeout(() => controller.abort(), 20000);
+  setState("checking","In progress","Checking…","","Comparing the supplied prize terms.");
+  byId("evaluation").replaceChildren("Future AGI local checks",el("b","","Running…"));
+  try {
+    const response = await fetch("/api/check", {
+      method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify(source),
+      signal:controller.signal, redirect:"error", cache:"no-store", credentials:"omit"
+    });
+    if (!response.ok) throw new Error("Check failed");
+    const data = await response.json();
+    if (request !== controller) return;
+    if (controller.signal.aborted || !validate(data, source)) throw new Error("Unexpected result");
+    if (source.text !== notice.value || source.faq !== faq.value) return reset();
+    display(data, source);
+  } catch {
+    if (request !== controller) return;
+    reset();
+    setState("error","Unavailable","No claim issued","","The result could not be verified. Check the input and local service, then try again.");
+    byId("evaluation").replaceChildren("Future AGI local checks",el("b","","Unavailable"));
+  } finally {
+    clearTimeout(timeout);
+    if (request === controller) request = null;
+  }
+  if (matchMedia("(max-width:910px)").matches) result.scrollIntoView({block:"start"});
+};
+function unchanged() {
+  return current?.claim && current.source.text === notice.value && current.source.faq === faq.value;
+}
+approve.onclick = () => {
+  if (!unchanged()) return reset();
+  if (result.dataset.state !== "review") return;
+  setState("confirmed","Confirmed",byId("amount").textContent,byId("unit").textContent,
+    "You confirmed the amount and recipient. Editing either source resets this claim.");
+};
+copy.onclick = async () => {
+  if (!unchanged()) return reset();
+  if (result.dataset.state !== "confirmed") return;
+  const snapshot = current;
+  try {
+    await navigator.clipboard.writeText(snapshot.claim);
+    if (snapshot !== current) return;
+    label(copy,"Copied");
+    clearTimeout(copyTimer);
+    copyTimer = setTimeout(() => label(copy,"Copy claim"), 2200);
+  } catch {
+    if (snapshot !== current || !unchanged()) return;
+    byId("manualText").value = snapshot.claim;
+    byId("manual").showModal();
+    byId("manualText").select();
+  }
+};
+loadExample(0);
+</script>
+</body>
+</html>

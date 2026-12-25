@@ -1,0 +1,1032 @@
+{
+  "elapsed": 144,
+  "states": [
+    {
+      "n": "01",
+      "sec": 6,
+      "at": 0,
+      "section": "THE TASK",
+      "caption": "A university editor sees $12,000 in a contest notice. What can one winning team actually receive?",
+      "state": "ready",
+      "amount": "Awaiting check",
+      "payout": "",
+      "approve": false,
+      "copy": false,
+      "cover": 673,
+      "captionHeight": 60
+    },
+    {
+      "n": "02",
+      "sec": 4,
+      "at": 6,
+      "section": "01  /  POOL",
+      "caption": "Start with the two sentences in this synthetic notice. The FAQ is optional.",
+      "state": "ready",
+      "amount": "Awaiting check",
+      "payout": "",
+      "approve": false,
+      "copy": false,
+      "cover": 673,
+      "captionHeight": 30
+    },
+    {
+      "n": "03",
+      "sec": 6,
+      "at": 10,
+      "section": "01  /  POOL",
+      "caption": "The draft says $1,800 per team. Quoting the pool would overstate the award by $10,200.",
+      "state": "review",
+      "amount": "$1,800",
+      "payout": "USD per team",
+      "approve": true,
+      "copy": false,
+      "cover": 691,
+      "captionHeight": 60
+    },
+    {
+      "n": "04",
+      "sec": 5,
+      "at": 16,
+      "section": "01  /  POOL",
+      "caption": "Select an evidence row to highlight the exact words in the source.",
+      "state": "review",
+      "amount": "$1,800",
+      "payout": "USD per team",
+      "approve": true,
+      "copy": false,
+      "cover": 691,
+      "captionHeight": 30
+    },
+    {
+      "n": "05",
+      "sec": 6,
+      "at": 21,
+      "section": "01  /  TRACE",
+      "caption": "Future AGI traces each step locally. Short spans can read 0 ms at this clock resolution.",
+      "state": "review",
+      "amount": "$1,800",
+      "payout": "USD per team",
+      "approve": true,
+      "copy": false,
+      "cover": 691,
+      "captionHeight": 30
+    },
+    {
+      "n": "06",
+      "sec": 6,
+      "at": 27,
+      "section": "01  /  TRACE",
+      "caption": "Four checks test the output structure, quotes, amount support and workflow state. A human still checks meaning.",
+      "state": "review",
+      "amount": "$1,800",
+      "payout": "USD per team",
+      "approve": true,
+      "copy": false,
+      "cover": 691,
+      "captionHeight": 60
+    },
+    {
+      "n": "07",
+      "sec": 5,
+      "at": 33,
+      "section": "01  /  EDITOR",
+      "caption": "The editor confirms the draft. Only then can they copy it. The app never publishes it.",
+      "state": "confirmed",
+      "amount": "$1,800",
+      "payout": "USD per team",
+      "approve": false,
+      "copy": true,
+      "cover": 691,
+      "captionHeight": 30
+    },
+    {
+      "n": "08",
+      "sec": 5,
+      "at": 38,
+      "section": "02  /  UPDATE",
+      "caption": "A correction arrives. Editing either source immediately revokes approval.",
+      "state": "ready",
+      "amount": "Awaiting check",
+      "payout": "",
+      "approve": false,
+      "copy": false,
+      "cover": 673,
+      "captionHeight": 30
+    },
+    {
+      "n": "09",
+      "sec": 6,
+      "at": 43,
+      "section": "02  /  UPDATE",
+      "caption": "The amount is disputed. Both confirmation and copying stay locked until the editor can verify the correction.",
+      "state": "hold",
+      "amount": "No claim issued",
+      "payout": "",
+      "approve": false,
+      "copy": false,
+      "cover": 682,
+      "captionHeight": 60
+    },
+    {
+      "n": "10",
+      "sec": 5,
+      "at": 49,
+      "section": "03  /  UNITS",
+      "caption": "Now both documents say $1,100. Would you publish that number?",
+      "state": "ready",
+      "amount": "Awaiting check",
+      "payout": "",
+      "approve": false,
+      "copy": false,
+      "cover": 673,
+      "captionHeight": 30
+    },
+    {
+      "n": "11",
+      "sec": 6,
+      "at": 54,
+      "section": "03  /  UNITS",
+      "caption": "The notice says per person. The FAQ says per team. PrizeProof holds the draft even though the numbers match.",
+      "state": "hold",
+      "amount": "No claim issued",
+      "payout": "",
+      "approve": false,
+      "copy": false,
+      "cover": 682,
+      "captionHeight": 60
+    },
+    {
+      "n": "12",
+      "sec": 6,
+      "at": 60,
+      "section": "03  /  TRACE",
+      "caption": "An extra span shows the FAQ review. A consistent hold can pass all four local checks.",
+      "state": "hold",
+      "amount": "No claim issued",
+      "payout": "",
+      "approve": false,
+      "copy": false,
+      "cover": 682,
+      "captionHeight": 30
+    },
+    {
+      "n": "13",
+      "sec": 4,
+      "at": 66,
+      "section": "03  /  TRACE",
+      "caption": "The decision path ends in human review. Neither source wins by default.",
+      "state": "hold",
+      "amount": "No claim issued",
+      "payout": "",
+      "approve": false,
+      "copy": false,
+      "cover": 682,
+      "captionHeight": 30
+    },
+    {
+      "n": "14",
+      "sec": 6,
+      "at": 70,
+      "section": "04  /  GOODS",
+      "caption": "This camera is worth $2,400. A retail value alone cannot support a cash claim.",
+      "state": "hold",
+      "amount": "No claim issued",
+      "payout": "",
+      "approve": false,
+      "copy": false,
+      "cover": 682,
+      "captionHeight": 30
+    },
+    {
+      "n": "15",
+      "sec": 6,
+      "at": 76,
+      "section": "05  /  ASK",
+      "caption": "Here is a fresh notice. The amount is clear. The missing detail is who receives it.",
+      "state": "hold",
+      "amount": "No claim issued",
+      "payout": "",
+      "approve": false,
+      "copy": false,
+      "cover": 682,
+      "captionHeight": 30
+    },
+    {
+      "n": "16",
+      "sec": 6,
+      "at": 82,
+      "section": "05  /  ASK",
+      "caption": "A video limit per team does not establish payment per team. The editor still needs an answer.",
+      "state": "hold",
+      "amount": "No claim issued",
+      "payout": "",
+      "approve": false,
+      "copy": false,
+      "cover": 682,
+      "captionHeight": 60
+    },
+    {
+      "n": "17",
+      "sec": 4,
+      "at": 88,
+      "section": "05  /  ASK",
+      "caption": "The organizer supplies a clarification. Recheck both sources together.",
+      "state": "ready",
+      "amount": "Awaiting check",
+      "payout": "",
+      "approve": false,
+      "copy": false,
+      "cover": 673,
+      "captionHeight": 30
+    },
+    {
+      "n": "18",
+      "sec": 6,
+      "at": 92,
+      "section": "05  /  ASK",
+      "caption": "The two pieces of evidence now support $3,200 per team. Approval is still required.",
+      "state": "review",
+      "amount": "$3,200",
+      "payout": "USD per team",
+      "approve": true,
+      "copy": false,
+      "cover": 691,
+      "captionHeight": 30
+    },
+    {
+      "n": "19",
+      "sec": 6,
+      "at": 98,
+      "section": "06  /  WORDS",
+      "caption": "An early test missed amounts written twice. The revised rule checks whether the words agree with the digits.",
+      "state": "hold",
+      "amount": "No claim issued",
+      "payout": "",
+      "approve": false,
+      "copy": false,
+      "cover": 682,
+      "captionHeight": 60
+    },
+    {
+      "n": "20",
+      "sec": 5,
+      "at": 104,
+      "section": "06  /  WORDS",
+      "caption": "With matching words and digits the editor can review the corrected amount.",
+      "state": "review",
+      "amount": "$3,200",
+      "payout": "USD per team",
+      "approve": true,
+      "copy": false,
+      "cover": 691,
+      "captionHeight": 30
+    },
+    {
+      "n": "21",
+      "sec": 6,
+      "at": 109,
+      "section": "06  /  TOTAL",
+      "caption": "Two payments of $600 add up to $1,200. The stated $900 total is inconsistent. The app withholds the claim.",
+      "state": "hold",
+      "amount": "No claim issued",
+      "payout": "",
+      "approve": false,
+      "copy": false,
+      "cover": 682,
+      "captionHeight": 60
+    },
+    {
+      "n": "22",
+      "sec": 5,
+      "at": 115,
+      "section": "06  /  DENIAL",
+      "caption": "One word reverses the meaning. This payment is explicitly denied.",
+      "state": "hold",
+      "amount": "No claim issued",
+      "payout": "",
+      "approve": false,
+      "copy": false,
+      "cover": 682,
+      "captionHeight": 30
+    },
+    {
+      "n": "23",
+      "sec": 5,
+      "at": 120,
+      "section": "07  /  RETRY",
+      "caption": "In this simulated service failure, the last amount disappears and the app blocks copying.",
+      "state": "error",
+      "amount": "No claim issued",
+      "payout": "",
+      "approve": false,
+      "copy": false,
+      "cover": 682,
+      "captionHeight": 60
+    },
+    {
+      "n": "24",
+      "sec": 5,
+      "at": 125,
+      "section": "07  /  RETRY",
+      "caption": "The local service responds on retry. The new draft is $600 per person.",
+      "state": "review",
+      "amount": "$600",
+      "payout": "USD per person",
+      "approve": true,
+      "copy": false,
+      "cover": 691,
+      "captionHeight": 30
+    },
+    {
+      "n": "25",
+      "sec": 7,
+      "at": 130,
+      "section": "08  /  TESTS",
+      "caption": "On 18 additional synthetic cases, exact matches rose from 13 to 17 after fixes. One fraction of a pool is still missed.",
+      "state": "review",
+      "amount": "$600",
+      "payout": "USD per person",
+      "approve": true,
+      "copy": false,
+      "cover": 691,
+      "captionHeight": 60
+    },
+    {
+      "n": "26",
+      "sec": 7,
+      "at": 137,
+      "section": "08  /  LIMITS",
+      "caption": "This rule-based agent checks short English excerpts in USD. Verify the current rules and recipient before sharing.",
+      "state": "review",
+      "amount": "$600",
+      "payout": "USD per person",
+      "approve": true,
+      "copy": false,
+      "cover": 691,
+      "captionHeight": 60
+    }
+  ],
+  "api": [
+    {
+      "rules": "First place receives USD 1,800 in cash per team. The overall prize pool is USD 12,000.",
+      "faq": "",
+      "response": {
+        "usd": 1800,
+        "unit": "team",
+        "reason": "The cash amount and payment unit are documented. Obtain human approval before publication.",
+        "events": [
+          {
+            "source": "rules",
+            "quote": "First place receives USD 1,800 in cash per team",
+            "decision": "The cash clause states USD 1,800. The payment unit is team."
+          },
+          {
+            "source": "rules",
+            "quote": "The overall prize pool is USD 12,000",
+            "decision": "The overall pool is separate from first place."
+          }
+        ],
+        "steps": [
+          "Inspect first-place rules",
+          "No FAQ supplied",
+          "Draft for human approval"
+        ],
+        "evaluation": {
+          "passed": 4,
+          "total": 4,
+          "checks": {
+            "schema": true,
+            "quotes": true,
+            "amount_supported": true,
+            "disposition": true
+          }
+        },
+        "trace": [
+          {
+            "step": "Read rules",
+            "ms": 1.998
+          },
+          {
+            "step": "Resolve evidence",
+            "ms": 0
+          },
+          {
+            "step": "Future AGI local checks",
+            "ms": 0
+          },
+          {
+            "step": "Review notice",
+            "ms": 3.001
+          }
+        ]
+      },
+      "state": "review"
+    },
+    {
+      "rules": "First place receives USD 1,800 in cash per team. The overall prize pool is USD 12,000.",
+      "faq": "The published amount is a printing error.",
+      "response": {
+        "usd": null,
+        "unit": null,
+        "reason": "The published amount is disputed. Obtain a confirmed correction. Human review is required.",
+        "events": [
+          {
+            "source": "rules",
+            "quote": "First place receives USD 1,800 in cash per team",
+            "decision": "The cash clause states USD 1,800. The payment unit is team."
+          },
+          {
+            "source": "rules",
+            "quote": "The overall prize pool is USD 12,000",
+            "decision": "The overall pool is separate from first place."
+          },
+          {
+            "source": "faq",
+            "quote": "The published amount is a printing error",
+            "decision": "The published amount is disputed. Obtain a confirmed correction."
+          }
+        ],
+        "steps": [
+          "Inspect first-place rules",
+          "Cross-check FAQ",
+          "Review payment exceptions",
+          "Compare payout evidence",
+          "Hold for review"
+        ],
+        "evaluation": {
+          "passed": 4,
+          "total": 4,
+          "checks": {
+            "schema": true,
+            "quotes": true,
+            "amount_supported": true,
+            "disposition": true
+          }
+        },
+        "trace": [
+          {
+            "step": "Read rules",
+            "ms": 1
+          },
+          {
+            "step": "Review FAQ",
+            "ms": 0
+          },
+          {
+            "step": "Resolve evidence",
+            "ms": 0
+          },
+          {
+            "step": "Future AGI local checks",
+            "ms": 0
+          },
+          {
+            "step": "Review notice",
+            "ms": 1
+          }
+        ]
+      },
+      "state": "hold"
+    },
+    {
+      "rules": "First prize is USD 1,100 in cash per person.",
+      "faq": "The entire first prize is USD 1,100 in cash per team, not per person.",
+      "response": {
+        "usd": null,
+        "unit": null,
+        "reason": "The sources disagree on the amount or payout unit. Ask a human to resolve the conflict.",
+        "events": [
+          {
+            "source": "rules",
+            "quote": "First prize is USD 1,100 in cash per person",
+            "decision": "The cash clause states USD 1,100. The payment unit is person."
+          },
+          {
+            "source": "faq",
+            "quote": "The entire first prize is USD 1,100 in cash per team, not per person",
+            "decision": "The cash clause states USD 1,100. The payment unit is team."
+          }
+        ],
+        "steps": [
+          "Inspect first-place rules",
+          "Cross-check FAQ",
+          "Compare payout evidence",
+          "Hold for review"
+        ],
+        "evaluation": {
+          "passed": 4,
+          "total": 4,
+          "checks": {
+            "schema": true,
+            "quotes": true,
+            "amount_supported": true,
+            "disposition": true
+          }
+        },
+        "trace": [
+          {
+            "step": "Read rules",
+            "ms": 0
+          },
+          {
+            "step": "Review FAQ",
+            "ms": 1
+          },
+          {
+            "step": "Resolve evidence",
+            "ms": 0
+          },
+          {
+            "step": "Future AGI local checks",
+            "ms": 0
+          },
+          {
+            "step": "Review notice",
+            "ms": 1
+          }
+        ]
+      },
+      "state": "hold"
+    },
+    {
+      "rules": "This year the first prize is a camera valued at USD 2,400.",
+      "faq": "",
+      "response": {
+        "usd": null,
+        "unit": null,
+        "reason": "The quoted value is for goods or services. Request a separate cash amount in USD. Human review is required.",
+        "events": [
+          {
+            "source": "rules",
+            "quote": "This year the first prize is a camera valued at USD 2,400",
+            "decision": "The quoted value is for goods or services. Request a separate cash amount in USD."
+          }
+        ],
+        "steps": [
+          "Inspect first-place rules",
+          "Stop on unresolved rules",
+          "Hold for review"
+        ],
+        "evaluation": {
+          "passed": 4,
+          "total": 4,
+          "checks": {
+            "schema": true,
+            "quotes": true,
+            "amount_supported": true,
+            "disposition": true
+          }
+        },
+        "trace": [
+          {
+            "step": "Read rules",
+            "ms": 0
+          },
+          {
+            "step": "Resolve evidence",
+            "ms": 0
+          },
+          {
+            "step": "Future AGI local checks",
+            "ms": 0
+          },
+          {
+            "step": "Review notice",
+            "ms": 0
+          }
+        ]
+      },
+      "state": "hold"
+    },
+    {
+      "rules": "First prize is USD 3,200 in cash.",
+      "faq": "",
+      "response": {
+        "usd": 3200,
+        "unit": "unspecified",
+        "reason": "The cash amount is documented but the payment unit is unspecified. Obtain human approval before publication.",
+        "events": [
+          {
+            "source": "rules",
+            "quote": "First prize is USD 3,200 in cash",
+            "decision": "The cash clause states USD 3,200."
+          }
+        ],
+        "steps": [
+          "Inspect first-place rules",
+          "No FAQ supplied",
+          "Draft for human approval"
+        ],
+        "evaluation": {
+          "passed": 4,
+          "total": 4,
+          "checks": {
+            "schema": true,
+            "quotes": true,
+            "amount_supported": true,
+            "disposition": true
+          }
+        },
+        "trace": [
+          {
+            "step": "Read rules",
+            "ms": 0
+          },
+          {
+            "step": "Resolve evidence",
+            "ms": 0
+          },
+          {
+            "step": "Future AGI local checks",
+            "ms": 0
+          },
+          {
+            "step": "Review notice",
+            "ms": 0
+          }
+        ]
+      },
+      "state": "hold"
+    },
+    {
+      "rules": "First prize is USD 3,200 in cash.",
+      "faq": "Each team must submit one video.",
+      "response": {
+        "usd": 3200,
+        "unit": "unspecified",
+        "reason": "The cash amount is documented but the payment unit is unspecified. Obtain human approval before publication.",
+        "events": [
+          {
+            "source": "rules",
+            "quote": "First prize is USD 3,200 in cash",
+            "decision": "The cash clause states USD 3,200."
+          },
+          {
+            "source": "faq",
+            "quote": "Each team must submit one video",
+            "decision": "This clause does not establish the payment recipient."
+          }
+        ],
+        "steps": [
+          "Inspect first-place rules",
+          "Seek FAQ recipient",
+          "Compare payout evidence",
+          "Draft for human approval"
+        ],
+        "evaluation": {
+          "passed": 4,
+          "total": 4,
+          "checks": {
+            "schema": true,
+            "quotes": true,
+            "amount_supported": true,
+            "disposition": true
+          }
+        },
+        "trace": [
+          {
+            "step": "Read rules",
+            "ms": 0
+          },
+          {
+            "step": "Review FAQ",
+            "ms": 0
+          },
+          {
+            "step": "Resolve evidence",
+            "ms": 0
+          },
+          {
+            "step": "Future AGI local checks",
+            "ms": 0
+          },
+          {
+            "step": "Review notice",
+            "ms": 0
+          }
+        ]
+      },
+      "state": "hold"
+    },
+    {
+      "rules": "First prize is USD 3,200 in cash.",
+      "faq": "Each team receives a single payment.",
+      "response": {
+        "usd": 3200,
+        "unit": "team",
+        "reason": "The cash amount and payment unit are documented. Obtain human approval before publication.",
+        "events": [
+          {
+            "source": "rules",
+            "quote": "First prize is USD 3,200 in cash",
+            "decision": "The cash clause states USD 3,200."
+          },
+          {
+            "source": "faq",
+            "quote": "Each team receives a single payment",
+            "decision": "The organizer clarifies the payment recipient. The payment unit is team."
+          }
+        ],
+        "steps": [
+          "Inspect first-place rules",
+          "Seek FAQ recipient",
+          "Compare payout evidence",
+          "Draft for human approval"
+        ],
+        "evaluation": {
+          "passed": 4,
+          "total": 4,
+          "checks": {
+            "schema": true,
+            "quotes": true,
+            "amount_supported": true,
+            "disposition": true
+          }
+        },
+        "trace": [
+          {
+            "step": "Read rules",
+            "ms": 0
+          },
+          {
+            "step": "Review FAQ",
+            "ms": 0
+          },
+          {
+            "step": "Resolve evidence",
+            "ms": 0
+          },
+          {
+            "step": "Future AGI local checks",
+            "ms": 1
+          },
+          {
+            "step": "Review notice",
+            "ms": 1
+          }
+        ]
+      },
+      "state": "review"
+    },
+    {
+      "rules": "First place: cash prize of three thousand U.S. dollars (USD $3,200) per team.",
+      "faq": "",
+      "response": {
+        "usd": null,
+        "unit": null,
+        "reason": "The currency or number scale is not explicit enough. Human review is required.",
+        "events": [
+          {
+            "source": "rules",
+            "quote": "First place: cash prize of three thousand U.S. dollars (USD $3,200) per team",
+            "decision": "The currency or number scale is not explicit enough."
+          }
+        ],
+        "steps": [
+          "Inspect first-place rules",
+          "Stop on unresolved rules",
+          "Hold for review"
+        ],
+        "evaluation": {
+          "passed": 4,
+          "total": 4,
+          "checks": {
+            "schema": true,
+            "quotes": true,
+            "amount_supported": true,
+            "disposition": true
+          }
+        },
+        "trace": [
+          {
+            "step": "Read rules",
+            "ms": 0
+          },
+          {
+            "step": "Resolve evidence",
+            "ms": 0
+          },
+          {
+            "step": "Future AGI local checks",
+            "ms": 0
+          },
+          {
+            "step": "Review notice",
+            "ms": 0
+          }
+        ]
+      },
+      "state": "hold"
+    },
+    {
+      "rules": "First place: cash prize of three thousand two hundred U.S. dollars (USD $3,200) per team.",
+      "faq": "",
+      "response": {
+        "usd": 3200,
+        "unit": "team",
+        "reason": "The cash amount and payment unit are documented. Obtain human approval before publication.",
+        "events": [
+          {
+            "source": "rules",
+            "quote": "First place: cash prize of three thousand two hundred U.S. dollars (USD $3,200) per team",
+            "decision": "The cash clause states USD 3,200. The payment unit is team."
+          }
+        ],
+        "steps": [
+          "Inspect first-place rules",
+          "No FAQ supplied",
+          "Draft for human approval"
+        ],
+        "evaluation": {
+          "passed": 4,
+          "total": 4,
+          "checks": {
+            "schema": true,
+            "quotes": true,
+            "amount_supported": true,
+            "disposition": true
+          }
+        },
+        "trace": [
+          {
+            "step": "Read rules",
+            "ms": 0
+          },
+          {
+            "step": "Resolve evidence",
+            "ms": 0
+          },
+          {
+            "step": "Future AGI local checks",
+            "ms": 0
+          },
+          {
+            "step": "Review notice",
+            "ms": 0
+          }
+        ]
+      },
+      "state": "review"
+    },
+    {
+      "rules": "First prize is USD 900 cash per team, paid in two installments of USD 600 each.",
+      "faq": "",
+      "response": {
+        "usd": null,
+        "unit": null,
+        "reason": "Installments do not add up to the stated gross prize. Human review is required.",
+        "events": [
+          {
+            "source": "rules",
+            "quote": "First prize is USD 900 cash per team, paid in two installments of USD 600 each",
+            "decision": "Installments do not add up to the stated gross prize."
+          }
+        ],
+        "steps": [
+          "Inspect first-place rules",
+          "Stop on unresolved rules",
+          "Hold for review"
+        ],
+        "evaluation": {
+          "passed": 4,
+          "total": 4,
+          "checks": {
+            "schema": true,
+            "quotes": true,
+            "amount_supported": true,
+            "disposition": true
+          }
+        },
+        "trace": [
+          {
+            "step": "Read rules",
+            "ms": 0
+          },
+          {
+            "step": "Resolve evidence",
+            "ms": 0
+          },
+          {
+            "step": "Future AGI local checks",
+            "ms": 0
+          },
+          {
+            "step": "Review notice",
+            "ms": 0
+          }
+        ]
+      },
+      "state": "hold"
+    },
+    {
+      "rules": "The winning team will not receive USD 600 in cash.",
+      "faq": "",
+      "response": {
+        "usd": null,
+        "unit": null,
+        "reason": "A denial, example or condition may override this amount. Verify the full terms. Human review is required.",
+        "events": [
+          {
+            "source": "rules",
+            "quote": "The winning team will not receive USD 600 in cash",
+            "decision": "A denial, example or condition may override this amount. Verify the full terms."
+          }
+        ],
+        "steps": [
+          "Inspect first-place rules",
+          "Review payment exceptions",
+          "Stop on unresolved rules",
+          "Hold for review"
+        ],
+        "evaluation": {
+          "passed": 4,
+          "total": 4,
+          "checks": {
+            "schema": true,
+            "quotes": true,
+            "amount_supported": true,
+            "disposition": true
+          }
+        },
+        "trace": [
+          {
+            "step": "Read rules",
+            "ms": 0
+          },
+          {
+            "step": "Resolve evidence",
+            "ms": 0
+          },
+          {
+            "step": "Future AGI local checks",
+            "ms": 0
+          },
+          {
+            "step": "Review notice",
+            "ms": 0
+          }
+        ]
+      },
+      "state": "hold"
+    },
+    {
+      "rules": "First place receives USD 600 in cash per person.",
+      "faq": "",
+      "response": {
+        "error": "test failure"
+      },
+      "state": "error"
+    },
+    {
+      "rules": "First place receives USD 600 in cash per person.",
+      "faq": "",
+      "response": {
+        "usd": 600,
+        "unit": "person",
+        "reason": "The cash amount and payment unit are documented. Obtain human approval before publication.",
+        "events": [
+          {
+            "source": "rules",
+            "quote": "First place receives USD 600 in cash per person",
+            "decision": "The cash clause states USD 600. The payment unit is person."
+          }
+        ],
+        "steps": [
+          "Inspect first-place rules",
+          "No FAQ supplied",
+          "Draft for human approval"
+        ],
+        "evaluation": {
+          "passed": 4,
+          "total": 4,
+          "checks": {
+            "schema": true,
+            "quotes": true,
+            "amount_supported": true,
+            "disposition": true
+          }
+        },
+        "trace": [
+          {
+            "step": "Read rules",
+            "ms": 0
+          },
+          {
+            "step": "Resolve evidence",
+            "ms": 0
+          },
+          {
+            "step": "Future AGI local checks",
+            "ms": 0
+          },
+          {
+            "step": "Review notice",
+            "ms": 0
+          }
+        ]
+      },
+      "state": "review"
+    }
+  ],
+  "failures": []
+}

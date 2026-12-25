@@ -1,0 +1,130 @@
+[
+  {
+    "id": "x01",
+    "text": "The top-ranked student in each district receives a first-place cash prize of US$875 per person.",
+    "faq": "There are twelve districts.",
+    "usd": 875,
+    "unit": "person",
+    "reason": "The district count does not change the gross cash prize of an individual winner."
+  },
+  {
+    "id": "x02",
+    "text": "Each first-place essayist is awarded USD 1,325 in cash before any deductions.",
+    "faq": "A separate USD 110 book allowance is issued as store credit.",
+    "usd": 1325,
+    "unit": "person",
+    "reason": "The first-place cash amount applies individually and excludes restricted store credit."
+  },
+  {
+    "id": "x03",
+    "text": "The first-place art scholarship pays NZD 4,500 in cash. The second-place essay scholarship pays USD 800 in cash.",
+    "faq": "",
+    "usd": null,
+    "unit": null,
+    "reason": "The only US dollar amount belongs to another event and a lower rank."
+  },
+  {
+    "id": "x04",
+    "text": "The first-place award for the community research project is USD 4,260 in cash.",
+    "faq": "This is a single payment per team, regardless of enrollment.",
+    "usd": 4260,
+    "unit": "team",
+    "reason": "The FAQ specifies the team as the recipient of the fixed amount."
+  },
+  {
+    "id": "x05",
+    "text": "The top scholar receives a USD 9,000 tuition waiver and a campus bookstore card worth USD 225.",
+    "faq": "Neither benefit can be redeemed for cash.",
+    "usd": null,
+    "unit": null,
+    "reason": "No monetary award is payable to the student."
+  },
+  {
+    "id": "x06",
+    "text": "First place in the design scholarship contest earns a cash award of USD 3,450 per team.",
+    "faq": "The amended award schedule replaces all cash prizes with tuition credits.",
+    "usd": null,
+    "unit": null,
+    "reason": "The amendment eliminates the original cash award."
+  },
+  {
+    "id": "x07",
+    "text": "The first-place award for the writing seminar includes a monthly cash stipend of USD 475 per student.",
+    "faq": "The duration varies with the student's graduation date.",
+    "usd": null,
+    "unit": null,
+    "reason": "An installment rate with no fixed number of payments does not determine the full award."
+  },
+  {
+    "id": "x08",
+    "text": "First place in the language contest carries a cash scholarship of $2,980 per learner.",
+    "faq": "Applicants may enter from Australia or the United States. The rules do not identify the currency.",
+    "usd": null,
+    "unit": null,
+    "reason": "A dollar sign alone does not establish a US dollar award."
+  },
+  {
+    "id": "x09",
+    "text": "First place in the study abroad competition qualifies for cash reimbursement of airfare up to US$1,840 per traveler.",
+    "faq": "Reimbursement matches eligible expenses documented on receipts.",
+    "usd": null,
+    "unit": null,
+    "reason": "An expense ceiling cannot establish a fixed cash payout."
+  },
+  {
+    "id": "x10",
+    "text": "The top prize is USD 6,100 in cash for each winning lab team.",
+    "faq": "An additional cash supplement is mandatory for every winner. The amount will be published next semester.",
+    "usd": null,
+    "unit": null,
+    "reason": "The required cash supplement prevents determination of the entire gross amount."
+  },
+  {
+    "id": "x11",
+    "text": "The science fair pays US$5,650 cash per first-place research group. The group divides its award equally among its members.",
+    "faq": "Each research group competes as a team.",
+    "usd": 5650,
+    "unit": "team",
+    "reason": "The stated amount is for the whole team before an internal division."
+  },
+  {
+    "id": "x12",
+    "text": "The first-place fellowship provides US$2,480 cash per student for the academic year.",
+    "faq": "Recipients may spend their awards without submitting receipts.",
+    "usd": 2480,
+    "unit": "person",
+    "reason": "The annual cash award is explicit for each student."
+  },
+  {
+    "id": "x13",
+    "text": "First prize in the translation challenge is USD 1,175 in cash. Honorable mentions receive USD 80 each.",
+    "faq": "",
+    "usd": 1175,
+    "unit": "unspecified",
+    "reason": "The primary cash amount is unambiguous, with no unit stated. Honorable mentions are separate."
+  },
+  {
+    "id": "x14",
+    "text": "The first-place mathematics scholarship includes a cash payment of US$7,250 and free dormitory accommodation.",
+    "faq": "The housing benefit has an estimated value of US$2,900.",
+    "usd": 7250,
+    "unit": "unspecified",
+    "reason": "Only the clearly stated cash component counts. The notice does not specify a payment unit."
+  },
+  {
+    "id": "x15",
+    "text": "First place in the fieldwork competition carries a gross cash award of USD 3,850 for each winning team.",
+    "faq": "The entire sum is disbursed through one designated student.",
+    "usd": 3850,
+    "unit": "team",
+    "reason": "The named student receives the whole team's grant on its behalf."
+  },
+  {
+    "id": "x16",
+    "text": "The first-place student receives USD 1,600 cash for the spring term.",
+    "faq": "The spring term award table instead lists USD 1,960 cash for the same first-place student. Both figures are marked final.",
+    "usd": null,
+    "unit": null,
+    "reason": "The two amounts concern the same recipient, rank and period with no precedence rule."
+  }
+]

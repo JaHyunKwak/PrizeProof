@@ -1,0 +1,146 @@
+[
+  {
+    "id": "t01",
+    "text": "The tournament champion receives USD 4,750 in cash per team.",
+    "faq": "The semifinal travel allowance is separate.",
+    "usd": 4750,
+    "unit": "team",
+    "reason": "The champion's award is a fixed team payment. Travel support is unrelated."
+  },
+  {
+    "id": "t02",
+    "text": "The first-place cash prize was USD 3,200 for the May tournament.",
+    "faq": "The new tournament moves to June. The June prize schedule is pending.",
+    "usd": null,
+    "unit": null,
+    "reason": "The quoted figure belongs to May. No June cash figure is confirmed."
+  },
+  {
+    "id": "t03",
+    "text": "First prize is US$925 cash per person. The awards dinner is on April 8.",
+    "faq": "Correction: The awards dinner is on April 9.",
+    "usd": 925,
+    "unit": "person",
+    "reason": "The date correction leaves the cash amount and individual allocation intact."
+  },
+  {
+    "id": "t04",
+    "text": "The first-place squad wins USD 1,900 in cash.",
+    "faq": "The published amount is a printing error. The organizer has not issued the corrected amount.",
+    "usd": null,
+    "unit": null,
+    "reason": "The organizer withdrew the only figure and has yet to confirm a replacement."
+  },
+  {
+    "id": "t05",
+    "text": "The tournament offers a US$12,000 cash purse. First place receives half of the purse.",
+    "faq": "The other half is divided among the remaining finalists.",
+    "usd": 6000,
+    "unit": "unspecified",
+    "reason": "Half of the fixed all-cash purse is the exact first prize. The distribution unit is not stated."
+  },
+  {
+    "id": "t06",
+    "text": "The champion receives a US$3,400 training package.",
+    "faq": "The package covers coaching and venue hire. There is no cash option.",
+    "usd": null,
+    "unit": null,
+    "reason": "The valuation covers services only."
+  },
+  {
+    "id": "t07",
+    "text": "First place pays USD 8,300 in cash per team before withholding.",
+    "faq": "The local tax rate is 15 percent.",
+    "usd": 8300,
+    "unit": "team",
+    "reason": "The gross amount is the stated team prize before tax."
+  },
+  {
+    "id": "t08",
+    "text": "The first-place prize is 2,500 dollars in cash per person.",
+    "faq": "Payment is in local dollars. The host city has not been selected.",
+    "usd": null,
+    "unit": null,
+    "reason": "The currency is not identified as United States dollars."
+  },
+  {
+    "id": "t09",
+    "text": "First prize consists of a silver cup and US$1,650 cash.",
+    "faq": "Engraving is provided at no charge.",
+    "usd": 1650,
+    "unit": "unspecified",
+    "reason": "The cash component is independently priced. A cup does not determine the payout unit."
+  },
+  {
+    "id": "t10",
+    "text": "The championship pays USD 2,350 in cash per team for a full bracket.",
+    "faq": "A smaller field reduces the first-place award to USD 1,500 per team. Registration is still open.",
+    "usd": null,
+    "unit": null,
+    "reason": "The final field size determines which of two amounts applies."
+  },
+  {
+    "id": "t11",
+    "text": "First place earns USD 480 cash for each player on the winning roster.",
+    "faq": "Reserve players receive the same payment.",
+    "usd": 480,
+    "unit": "person",
+    "reason": "The stated prize is paid to each rostered player, including reserves."
+  },
+  {
+    "id": "t12",
+    "text": "First place earns US$5,100 cash per team.",
+    "faq": "The official prize table lists US$5,700 cash for first place per team.",
+    "usd": null,
+    "unit": null,
+    "reason": "Two first-place figures conflict. Neither statement supersedes the other."
+  },
+  {
+    "id": "t13",
+    "text": "The runner-up wins a US$350 equipment grant. First place wins US$2,850 in cash per team.",
+    "faq": "The team captain collects the payment for the team.",
+    "usd": 2850,
+    "unit": "team",
+    "reason": "The captain receives the team award on its behalf. The grant belongs to second place."
+  },
+  {
+    "id": "t14",
+    "text": "First prize is USD 4,100 in cash and event vouchers combined.",
+    "faq": "The winner chooses a voucher package before the balance is paid in cash.",
+    "usd": null,
+    "unit": null,
+    "reason": "The unselected voucher package determines the cash balance."
+  },
+  {
+    "id": "t15",
+    "text": "The first-place award is USD 1,560 in cash per person.",
+    "faq": "The winner receives USD 780 at the ceremony and USD 780 after verification.",
+    "usd": 1560,
+    "unit": "person",
+    "reason": "The two equal installments match the fixed gross individual award."
+  },
+  {
+    "id": "t16",
+    "text": "First place receives US$1,250 in cash per team at the regional qualifier.",
+    "faq": "The national final awards a different first prize. The notice covers both rounds.",
+    "usd": null,
+    "unit": null,
+    "reason": "The amount applies only to a qualifier. The overall championship award is not given."
+  },
+  {
+    "id": "t17",
+    "text": "The tournament awards first place a cash prize of US$6,450.",
+    "faq": "The sponsor also supplies a nontransferable rail pass.",
+    "usd": 6450,
+    "unit": "unspecified",
+    "reason": "The rail pass is additional. The notice gives no per-team or per-person allocation."
+  },
+  {
+    "id": "t18",
+    "text": "The first-place cash award is USD 950 for each competitor.",
+    "faq": "The payment policy specifies a single USD 950 prize shared by all four winners.",
+    "usd": null,
+    "unit": null,
+    "reason": "Individual and shared payment instructions conflict, so the payout cannot be confirmed."
+  }
+]
